@@ -1,0 +1,124 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  background-color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: black;
+}
+
+/* FORMS AREA */
+.forms {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* FORM CARD */
+form {
+  background-color: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 10px;
+
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* FORM TITLE */
+form h2 {
+  margin-bottom: 20px;
+}
+
+/* LABELS */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* CHECKBOX AREA */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 15px;
+
+  font-weight: normal;
+}
+
+.checkbox input {
+  width: auto;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+
+  margin-top: 20px;
+
+  background-color: royalblue;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  background-color: darkblue;
+}
+
+/* ERROR DISPLAY */
+#errorDisplay {
+
+  display: none;
+
+  background-color: #fee2e2;
+
+  color: darkred;
+
+  padding: 15px;
+
+  margin-bottom: 20px;
+
+  border-radius: 5px;
+
+  text-align: center;
+
+  font-weight: bold;
+}

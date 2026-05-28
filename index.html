@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Form Validation Project</title>
+
+  <!-- CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Register / Login Form</h1>
+
+    <!-- ERROR MESSAGE AREA -->
+    <div id="errorDisplay"></div>
+
+    <div class="forms">
+
+      <!-- REGISTER FORM -->
+      <form id="registration">
+
+        <h2>Register</h2>
+
+        <label>Username</label>
+        <input type="text" name="username">
+
+        <label>Email</label>
+        <input type="email" name="email">
+
+        <label>Password</label>
+        <input type="password" name="password">
+
+        <label>Confirm Password</label>
+        <input type="password" name="passwordCheck">
+
+        <label class="checkbox">
+          <input type="checkbox" name="terms">
+          Accept Terms & Conditions
+        </label>
+
+        <button type="submit">Register</button>
+
+      </form>
+
+
+      <!-- LOGIN FORM -->
+      <form id="login">
+
+        <h2>Login</h2>
+
+        <label>Username</label>
+        <input type="text" name="username">
+
+        <label>Password</label>
+        <input type="password" name="password">
+
+        <label class="checkbox">
+          <input type="checkbox" name="persist">
+          Keep me logged in
+        </label>
+
+        <button type="submit">Login</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT FILE -->
+  <script src="index.js"></script>
+
+</body>
+</html>
